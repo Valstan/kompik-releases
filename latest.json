@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
+  "version": "1.2.0",
   "file": "Valentinki-Setup.exe",
-  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.1.3/Valentinki-Setup.exe",
-  "sha256": "c3b004d1051cbdcfee3252976c12c77058f9881b94ded354a9d7afe99f21aee5",
-  "size": 210944,
-  "notes": "Канал отчётов вшит в сборку: отчёты об ошибках уходят в раздел Valentinki на любом компьютере без настройки. В окне видно состояние канала."
+  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.2.0/Valentinki-Setup.exe",
+  "sha256": "3b7519bf81ba10831df928cfc9ce736c42d202806b4cb9cbba7ec1ecdfe7bd71",
+  "size": 297472,
+  "notes": "Новогоднее оформление: гирлянды по краям экрана, виджет «Ёлочка» и праздничные рамки окон - каждая галочкой в менеджере. Подсветка больше не шлёт отчёты каждые пять минут."
 }
