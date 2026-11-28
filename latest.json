@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "file": "Valentinki-Setup.exe",
-  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.2.0/Valentinki-Setup.exe",
-  "sha256": "3b7519bf81ba10831df928cfc9ce736c42d202806b4cb9cbba7ec1ecdfe7bd71",
-  "size": 297472,
-  "notes": "Новогоднее оформление: гирлянды по краям экрана, виджет «Ёлочка» и праздничные рамки окон - каждая галочкой в менеджере. Подсветка больше не шлёт отчёты каждые пять минут."
+  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.2.1/Valentinki-Setup.exe",
+  "sha256": "efb8bf3bcfef76280cdd5d4845150ac0d7d0ddbc81ea0d7894cb280ab057aa97",
+  "size": 299520,
+  "notes": "Подсветка активного окна на Windows 10: кнопка в панели задач теперь находится по нормализованному имени (у кнопок Windows 10 нет AutomationId, а имя — это заголовок окна плюс мусор панели). Плашка подсветки больше не уезжает под панель задач: окно помечено WS_EX_TOPMOST, иначе подсветки не было видно вообще. Наши окна больше не считаются поломкой."
 }
