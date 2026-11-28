@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "file": "Valentinki-Setup.exe",
-  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.1.1/Valentinki-Setup.exe",
-  "sha256": "90e80919b1853900a83f3c6f1c1579b147282b58668cb0fca28913acc1a6b89a",
+  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.1.2/Valentinki-Setup.exe",
+  "sha256": "154379ad8b28bd23a02770c8e37e5c7b03c19b7b9ae6672ed100e520c61cd118",
   "size": 210432,
-  "notes": "Чистка окна: убраны старые кнопки и строка 'Папка утилит'. В окне видно версию и состояние обновления, есть кнопка 'Проверить обновление'."
+  "notes": "Чистка окна: убраны старые кнопки и строка 'Папка утилит'. В окне видно версию и состояние обновления, есть кнопка 'Проверить обновление' и строка 'В этой версии'."
 }
