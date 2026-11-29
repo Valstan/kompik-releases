@@ -1,8 +1,8 @@
 {
-  "version": "1.2.2",
+  "version": "1.3.0",
   "file": "Valentinki-Setup.exe",
-  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.2.2/Valentinki-Setup.exe",
-  "sha256": "1ae0eda33c610dc18dd71ea323209788c2ba3b5ff0bfa2cd0038345eda722f71",
-  "size": 306688,
-  "notes": "Otchet ob oshibke teper govorit, otkuda on: mashina, versiya sborki, polnyj put k exe i versiya Windows. Versiya vyнесена v odno mesto (BuildInfo.cs), poetomu menedzher, utility i publikaciya vsegda sovpadaют. Token razdela Valentinki vydan komnate sluzhby - proekt mozhet chitat svoy razdel i ubirat vypolnennoe v arkhiv."
+  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.3.0/Valentinki-Setup.exe",
+  "sha256": "e78b1ee79dfd5f2c9e0c7007ef63b3636aab04bc8557354ad592508d11174866",
+  "size": 567808,
+  "notes": "Новогоднее оформление переделано в объёмное: гирлянды, ёлочка и рамки окон светятся настоящим светом, а не плоскими заливками. Появилась отдельная настройка «Неоновые огни по краям окон и экрана» с выбором рисунка мигания: бегущие огни, попеременное мигание, переливание или смесь. Медвежат и пингвинов больше, они ходят по краям экрана и окон."
 }
