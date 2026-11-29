@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "file": "Valentinki-Setup.exe",
-  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.2.1/Valentinki-Setup.exe",
-  "sha256": "efb8bf3bcfef76280cdd5d4845150ac0d7d0ddbc81ea0d7894cb280ab057aa97",
-  "size": 299520,
-  "notes": "Подсветка активного окна на Windows 10: кнопка в панели задач теперь находится по нормализованному имени (у кнопок Windows 10 нет AutomationId, а имя — это заголовок окна плюс мусор панели). Плашка подсветки больше не уезжает под панель задач: окно помечено WS_EX_TOPMOST, иначе подсветки не было видно вообще. Наши окна больше не считаются поломкой."
+  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.2.2/Valentinki-Setup.exe",
+  "sha256": "1ae0eda33c610dc18dd71ea323209788c2ba3b5ff0bfa2cd0038345eda722f71",
+  "size": 306688,
+  "notes": "Otchet ob oshibke teper govorit, otkuda on: mashina, versiya sborki, polnyj put k exe i versiya Windows. Versiya vyнесена v odno mesto (BuildInfo.cs), poetomu menedzher, utility i publikaciya vsegda sovpadaют. Token razdela Valentinki vydan komnate sluzhby - proekt mozhet chitat svoy razdel i ubirat vypolnennoe v arkhiv."
 }
