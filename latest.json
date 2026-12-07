@@ -1,8 +1,8 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "file": "Valentinki-Setup.exe",
-  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.13.0/Valentinki-Setup.exe",
-  "sha256": "a2f9aeed73a0314c59da5889fbfd62004793b2c6be44e862d1dc3bdee264569f",
-  "size": 856064,
-  "notes": "1.13.0 — «Валентинки» больше не падают на 32-битной Windows: виджет даты и подсветка активной кнопки панели задач теперь запускаются на любой машине. Причина: функции SetWindowLongPtrW и GetClassLongPtrW есть только в 64-битном user32.dll, на 32-битной Windows вызов падал с «не удалось найти точку входа» — виджет даты писал в отчёт об ошибке (пачками раз в 15 секунд), а подсветка не запускалась вовсе и молчала. Теперь функция выбирается по разрядности: 64 бита — SetWindowLongPtrW, 32 бита — SetWindowLongW. Подсветка и виджет работают как прежде."
+  "url": "https://github.com/Valstan/kompik-releases/releases/download/v1.14.0/Valentinki-Setup.exe",
+  "sha256": "609eb7f72d4787f6c081b302f6db8d13cc44028b6ee280927034f0b17d068ffb",
+  "size": 858624,
+  "notes": "1.14.0 — новогоднее оформление больше не падает на 32-битной Windows. Функции SetWindowLongPtrW, GetWindowLongPtrW и GetClassLongPtrW есть только в 64-битном user32.dll, поэтому на 32-битной Windows вызов падал с «не удалось найти точку входа», и оформление не запускалось вовсе (падало молча, в отчёт ничего не писалось). Теперь функция выбирается по разрядности — ровно как в подсветке и виджете даты (1.13.0). Оформление работает как прежде."
 }
